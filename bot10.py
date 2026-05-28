@@ -1,7 +1,7 @@
 import telebot
 import os
 
-TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN_10")
+TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN_10") or "8466960121:AAFPDBFoLAvBzZWKM7amMg3GDAHydPXBcLo"
 ADMIN_ID = int(os.environ.get("ADMIN_ID", "6144514730"))
 bot = telebot.TeleBot(TELEGRAM_TOKEN)
 user_map = {}
